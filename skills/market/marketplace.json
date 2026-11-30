@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "skill": {
+    "name": "market",
+    "displayName": { "zh": "EasyCode 技能市场", "en": "EasyCode Skill Marketplace" },
+    "description": {
+      "zh": "搜索 EasyCode 技能市场，并校验下载包后安全安装技能。",
+      "en": "Search the EasyCode skill marketplace and install verified skill packages."
+    },
+    "version": "1.0.0",
+    "usageExample": "帮我在技能市场找一个制作演示文稿的技能并安装。"
+  },
+  "storage": { "packageKey": "skills/market/market_1.0.0.zip" },
+  "media": { "examples": [] }
+}
