@@ -6,15 +6,15 @@
       "zh": "抖音开放CLI",
       "en": "Douyin Open CLI"
     },
-    "version": "1.0.1",
+    "version": "1.0.2",
     "usageExample": "帮我安装抖音开放 CLI 并扫码登录，之后把 video-work 目录下的成片.mp4 投稿到抖音。",
     "description": {
-      "zh": "安装配置抖音开放平台命令行客户端 douyin-open-cli：跨平台安装（macOS、Linux、Windows，含渠道版与手动安装校验）、扫码授权登录与轮询等待、版本检查与更新。装好后即可继续完成作品投稿、评论互动、作品分析与 AI 分身管理。",
+      "zh": "安装配置抖音开放平台命令行客户端 douyin-open-cli：跨平台安装（macOS、Linux、Windows，含渠道版与手动安装校验）、扫码授权登录与轮询等待、版本检查与更新（macOS/Linux 自升级，Windows 经 install.ps1）。装好后即可继续完成作品投稿、评论互动、作品分析与 AI 分身管理。",
       "en": "Install and set up douyin-open-cli, the command-line client for Douyin Open Platform: cross-platform installation (macOS, Linux, Windows, including channel variants and verified manual install), QR-code authorization login with polling, and version check and update. Once installed, continue with video publishing, comment management, content analytics and AI avatar workflows."
     }
   },
   "storage": {
-    "packageKey": "skills/douyin-open-cli/douyin-open-cli_1.0.1.zip"
+    "packageKey": "skills/douyin-open-cli/douyin-open-cli_1.0.2.zip"
   },
   "media": {
     "examples": []

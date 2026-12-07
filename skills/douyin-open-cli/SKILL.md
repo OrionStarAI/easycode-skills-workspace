@@ -3,8 +3,9 @@ name: douyin-open-cli
 category: 社媒运营
 tags: douyin, cli, 抖音, 开放平台, 安装
 author: OrionStar
-description: 使用 douyin-open-cli（抖音开放 CLI）安装配置抖音开放平台命令行客户端：扫码授权登录、跨平台安装（macOS/Linux/Windows，含渠道版与手动安装）、版本检查与更新。安装后可继续完成作品投稿、评论互动、作品分析、AI 分身与自建 Agent 管理。用户提到安装/更新/登录抖音 CLI、douyin-open-cli 或抖音开放平台命令行时使用；不用于抖音内部研发平台或任意第三方 CLI。
+description: 使用 douyin-open-cli（抖音开放 CLI）安装配置抖音开放平台命令行客户端：扫码授权登录、跨平台安装（macOS/Linux/Windows，含渠道版与手动安装）、版本检查与更新（macOS/Linux 自升级，Windows 经 install.ps1 更新）。安装后可继续完成作品投稿、评论互动、作品分析、AI 分身与自建 Agent 管理。用户提到安装/更新/登录抖音 CLI、douyin-open-cli 或抖音开放平台命令行时使用；不用于抖音内部研发平台或任意第三方 CLI。
 ---
+
 
 # 抖音开放 CLI 安装指南
 
