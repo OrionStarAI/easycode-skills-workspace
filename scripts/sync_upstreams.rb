@@ -134,13 +134,33 @@ end
 
 def relative_files(directory, ref, source_root)
   prefix = source_root.sub(%r{/\z}, "")
-  command_args = ["ls-tree", "-r", "--name-only", ref]
+  # List modes alongside paths: `-r` expands trees but keeps symlinks
+  # (mode 120000) as single entries pointing at their target path. Reading
+  # a symlink that resolves to a directory with File.binread raises
+  # Errno::EISDIR and aborts the whole sync, so only regular blobs
+  # (mode 100644/100755) are vendorable. Symlinked content is intentionally
+  # not followed: a vendored copy of a link would be a dead or duplicated
+  # path inside the marketplace package.
+  command_args = ["ls-tree", "-r", ref]
   # A dot means that the upstream skill lives at the repository root. Git
   # does not prefix root-level paths with "./", so list the complete tree in
   # that case instead of filtering for a literal dot path.
   command_args += ["--", prefix] unless prefix == "." || prefix.empty?
-  files = git_output(directory, *command_args).lines.map(&:chomp)
-  return files.reject(&:empty?) if prefix == "." || prefix.empty?
+  entries = git_output(directory, *command_args).lines.map(&:chomp).reject(&:empty?)
+  files = []
+  entries.each do |entry|
+    # `ls-tree` output is "<mode> <type> <sha>\t<path>"; split on the tab so
+    # paths containing spaces survive. Symlinks are mode 120000 but still
+    # report type "blob", so filter on the MODE: only regular files
+    # (100644/100755) are vendorable. Reading a symlink that resolves to a
+    # directory with File.binread raises Errno::EISDIR and aborts the sync;
+    # symlinked content is intentionally not followed because a vendored
+    # copy of a link would be a dead or duplicated path in the package.
+    parts = entry.split("\t", 2)
+    mode = parts[0].split(/\s+/)[0]
+    files << parts[1] if parts[1] && (mode == "100644" || mode == "100755")
+  end
+  return files if prefix == "." || prefix.empty?
 
   files.each_with_object([]) do |path, result|
     next if path.empty?
