@@ -3,7 +3,7 @@ name: show-me
 category: 演示与设计
 upstream: humanlayer/skills
 upstreamPath: plugins/show-me/skills/show-me
-upstreamSha: 653b6411c1f70c275a18e37673b042ff99f67ceb
+upstreamSha: 4d69d20f6e9b57b4fcf0d501ccfb1be961f0f329
 description: Help the user understand the current topic visually with concise diagrams,
   code-shape sketches, and focused HTML artifacts.
 disable-model-invocation: true

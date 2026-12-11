@@ -8,7 +8,7 @@ description: Create beautiful visual art in .png and .pdf documents using design
 license: Complete terms in LICENSE.txt
 upstream: anthropics/skills
 upstreamPath: skills/canvas-design
-upstreamSha: dbd4588f9e1033efb41dad4bef2f7947c8993d44
+upstreamSha: c82f95bc9d46711013adb11f692bcd915f559ce0
 author: anthropics
 ---
 

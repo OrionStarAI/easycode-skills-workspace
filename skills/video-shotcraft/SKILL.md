@@ -1,11 +1,16 @@
 ---
 name: video-shotcraft
-description: Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound design. Use for full product promos, reproducing Ink Press, single shot-card effects, or finding, adding, replacing and aligning sound effects in an existing product video or shot, including candidate-only SFX searches. 用真实页面、镜头卡与 Ink Press 模板制作产品宣传片；用户要求用 video-shotcraft 做视频、复刻模板、制作单镜头，或给已完成的产品片/镜头找音效候选、加音效、换音效、对齐声音时使用。
+description: Create cinematic product videos from frontend projects or webpages with
+  Remotion, real page captures, shot cards, the Ink Press template, beat sync and
+  sound design. Use for full product promos, reproducing Ink Press, single shot-card
+  effects, or finding, adding, replacing and aligning sound effects in an existing
+  product video or shot, including candidate-only SFX searches. 用真实页面、镜头卡与 Ink Press
+  模板制作产品宣传片；用户要求用 video-shotcraft 做视频、复刻模板、制作单镜头，或给已完成的产品片/镜头找音效候选、加音效、换音效、对齐声音时使用。
 category: 视频创作
 tags: video, remotion, product-promo, shot-design, beat-sync, sound-design
 upstream: Vincentwei1021/video-shotcraft
-upstreamPath: .
-upstreamSha: 1266a3ec4831289c4d893d42dd5102723658039a
+upstreamPath: "."
+upstreamSha: 24243efc76d8b73f5d21345f3bd077eb68ad7777
 upstreamExclude: demos/_legacy, assets/readme
 author: Vincentwei1021
 ---
