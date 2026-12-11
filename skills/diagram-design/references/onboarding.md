@@ -6,9 +6,9 @@ Takes about 60 seconds.
 
 Three source methods are supported. Jump to the relevant section:
 
-- [§ URL](#url) — fetch a live website
-- [§ Skill](#skill) — read an installed Agent Skill that carries design tokens
-- [§ Folder](#folder) — read a local design-system directory (CSS, JSON, Markdown)
+- [§ URL](#-url) — fetch a live website
+- [§ Skill](#-skill) — read an installed Agent Skill that carries design tokens
+- [§ Folder](#-folder) — read a local design-system directory (CSS, JSON, Markdown)
 
 ---
 
@@ -38,6 +38,19 @@ Gate-only choices use the same finish:
 
 - **(d) Manual:** accept the user's tokens, write them under a new `Custom tokens` section in `style-guide.md`, then offer to save a named profile.
 - **(e) Default:** proceed with the shipped skin. To persist that choice for this project, offer to write a `.diagram-design` marker containing exactly `profile: default`; write it only with explicit consent.
+
+---
+
+## Unattended runs
+
+A run is unattended when no user can answer during it: an autonomous session, a batch pipeline, or a scheduled agent. The first-time setup gate in `SKILL.md` §0 would otherwise stall the run or ship the default skin silently. Instead:
+
+1. Resolve any `.diagram-design` marker first, exactly as in an interactive run. A resolved marker bypasses the gate. Marker failures in `profiles.md` are not covered here: never substitute the default skin for a named profile; report the failure instead.
+2. If the gate would ask, take **(e) Default** without asking.
+3. Do not write a `.diagram-design` marker and do not edit `style-guide.md`. Both need explicit consent, which an unattended run cannot get.
+4. State beside the deliverable (in the run's report, summary, or handoff message) that the diagrams use the shipped default skin and can be restyled on request. One statement covers a batch. Never ship the default skin silently.
+
+When a user can answer, the gate asks as usual. Being in a hurry, or a long run, does not make a run unattended.
 
 ---
 
@@ -175,7 +188,7 @@ Write the new tokens to `style-guide.md`. Suggest running the `/regenerate-examp
 
 After onboarding, the user should:
 
-1. Open `assets/index.html` (gallery) and confirm the new palette feels coherent across all 45 visual types.
+1. Open a bundled example such as `assets/example-flowchart.html` and confirm the new palette reads cleanly. In a full plugin checkout, `assets/index.html` (the gallery) shows every visual type at once; the Claude Desktop skill ZIP leaves the gallery out, so use the example there.
 2. If any type looks off, they usually need to tune `muted` (often too dark or too light against the new `paper`).
 
 ---

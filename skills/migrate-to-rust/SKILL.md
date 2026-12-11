@@ -1,24 +1,23 @@
 ---
 name: migrate-to-rust
 metadata:
-  version: "1.0.0"
+  version: 1.0.1
+  publisher: google
   category: ApplicationDevelopment
-description: >-
-  Clones, analyzes, plans, and migrates legacy codebases (C++, Fortran, Java,
-  Python, C, Shell) from a GitHub URL or local directory to a modern,
-  high-performance, deterministic, 100% Safe Rust architecture, tracking live
-  telemetry across every task bucket, test failure/fix cycle, and
-  Profile-Guided Optimization (PGO) stage, and producing a first-person AI
-  storytelling report and interactive HTML infographic. Use when migrating a
-  GitHub repository or local codebase to Rust, porting legacy C++, Fortran,
-  Python, or Java workloads to memory-safe Rust, designing Struct-of-Arrays
-  (SoA) or SIMD Rust architectures, or optimizing Rust ports with LLVM PGO.
-  Don't use for unrelated non-Rust refactoring or single-line syntax questions.
+description: Clones, analyzes, plans, and migrates legacy codebases (C++, Fortran,
+  Java, Python, C, Shell) from a GitHub URL or local directory to a modern, high-performance,
+  deterministic, 100% Safe Rust architecture, tracking live telemetry across every
+  task bucket, test failure/fix cycle, and Profile-Guided Optimization (PGO) stage,
+  and producing a first-person AI storytelling report and interactive HTML infographic.
+  Use when migrating a GitHub repository or local codebase to Rust, porting legacy
+  C++, Fortran, Python, or Java workloads to memory-safe Rust, designing Struct-of-Arrays
+  (SoA) or SIMD Rust architectures, or optimizing Rust ports with LLVM PGO. Don't
+  use for unrelated non-Rust refactoring or single-line syntax questions.
 category: 开发工具
 tags: rust, migration, codebase-porting, pgo, telemetry
 upstream: google/skills
 upstreamPath: skills/developers/migrate-to-rust
-upstreamSha: a1a942f058366f70e11e36fda390ac4019272c9c
+upstreamSha: 7717eaa4ab17f47391bb5f89bcfcc46ef5c2d936
 author: google
 ---
 
